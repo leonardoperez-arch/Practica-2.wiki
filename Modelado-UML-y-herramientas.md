@@ -12,3 +12,6 @@ de uso y secuencias.
 
 ➢ Principios aplicados: SOLID para mantener claridad, separación de
 responsabilidades, y reusabilidad.
+
+## Diagrama de Casos de Uso
+![Casos de Uso](https://github.com/user-attachments/assets/64ae695b-bcf9-4c4b-ab0f-d55a83a40c6c)
